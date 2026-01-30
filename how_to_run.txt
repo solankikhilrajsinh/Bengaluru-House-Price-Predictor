@@ -1,0 +1,10 @@
+To activate virtual environment
+D:\ML_Projects\Bangalore_House_Price_Prediction>
+myenv\Scripts\activate
+
+
+To run project
+(myenv) D:\ML_Projects\Bangalore_House_Price_Prediction>
+python app.py
+
+http://127.0.0.1:5001/
